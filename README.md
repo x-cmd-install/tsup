@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,456 · **Forks**: 279 · **Open issues**: 647 · **Contributors**: 99
+- **Stars**: 11,461 · **Forks**: 279 · **Open issues**: 647 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 1 | 0 | 6 | 1 | 4 | 13 |
-| 90d | 2026-09-13 | 1 | 0 | 19 | 1 | 4 | 13 |
-| last180d | 2026-06-15 | 1 | 0 | 22 | 3 | 7 | 13 |
-| 360d | 2025-12-17 | 1 | 1 | 25 | 6 | 10 | 14 |
-| last720d | 2024-12-22 | 5 | 11 | 32 | 20 | 67 | 39 |
+| 30d | 2026-11-13 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 1 | 0 | 6 | 1 | 4 | 0 |
+| 90d | 2026-09-14 | 1 | 0 | 19 | 1 | 4 | 13 |
+| last180d | 2026-06-16 | 1 | 0 | 22 | 3 | 7 | 13 |
+| 360d | 2025-12-18 | 1 | 1 | 25 | 6 | 10 | 14 |
+| last720d | 2024-12-23 | 5 | 11 | 32 | 20 | 67 | 39 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tsup lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:46:50Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:17:26Z._

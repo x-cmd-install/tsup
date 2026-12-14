@@ -26,12 +26,12 @@ x install tsup
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.9 / 10**
+总评分: **4.7 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -47,7 +47,7 @@ x install tsup
 
 ## 流行度
 
-- **Star**: 11,461 · **Fork**: 279 · **开放 issue**: 647 · **贡献者**: 99
+- **Star**: 11,470 · **Fork**: 279 · **开放 issue**: 647 · **贡献者**: 99
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install tsup
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 1 | 0 | 6 | 1 | 4 | 0 |
-| 90d | 2026-09-14 | 1 | 0 | 19 | 1 | 4 | 13 |
-| last180d | 2026-06-16 | 1 | 0 | 22 | 3 | 7 | 13 |
-| 360d | 2025-12-18 | 1 | 1 | 25 | 6 | 10 | 14 |
-| last720d | 2024-12-23 | 5 | 11 | 32 | 20 | 67 | 39 |
+| 30d | 2026-11-14 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 6 | 1 | 4 | 0 |
+| 90d | 2026-09-15 | 1 | 0 | 19 | 1 | 4 | 13 |
+| last180d | 2026-06-17 | 1 | 0 | 22 | 3 | 7 | 13 |
+| 360d | 2025-12-19 | 1 | 1 | 25 | 6 | 10 | 14 |
+| last720d | 2024-12-24 | 5 | 11 | 32 | 20 | 67 | 39 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ tsup 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:17:27Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:05:15Z._

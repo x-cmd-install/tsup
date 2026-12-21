@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 207 · **Merged PRs**: 389 · **Open PRs**: 49 · **Closed issues**: 293 · **Open issues**: 354 · **Commits**: 793
+- **Releases**: 207 · **Merged PRs**: 389 · **Open PRs**: 51 · **Closed issues**: 293 · **Open issues**: 354 · **Commits**: 793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 6 | 1 | 4 | 0 |
-| 90d | 2026-09-21 | 1 | 0 | 20 | 1 | 4 | 13 |
-| last180d | 2026-06-23 | 1 | 0 | 23 | 3 | 7 | 13 |
-| 360d | 2025-12-25 | 1 | 1 | 26 | 6 | 10 | 14 |
-| last720d | 2024-12-30 | 5 | 11 | 33 | 18 | 67 | 39 |
+| 30d | 2026-11-21 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 8 | 1 | 4 | 0 |
+| 90d | 2026-09-22 | 1 | 0 | 21 | 1 | 4 | 13 |
+| last180d | 2026-06-24 | 1 | 0 | 25 | 3 | 7 | 13 |
+| 360d | 2025-12-26 | 1 | 1 | 28 | 6 | 10 | 14 |
+| last720d | 2024-12-31 | 5 | 11 | 35 | 18 | 66 | 39 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tsup lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:48:50Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:21:53Z._

@@ -30,8 +30,8 @@ Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,400 · **Forks**: 281 · **Open issues**: 647 · **Contributors**: 99
+- **Stars**: 11,401 · **Forks**: 281 · **Open issues**: 647 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 7 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 9 | 1 | 3 | 0 |
-| 90d | 2026-09-30 | 1 | 0 | 12 | 1 | 4 | 13 |
-| last180d | 2026-07-02 | 1 | 0 | 26 | 3 | 7 | 13 |
-| 360d | 2026-01-03 | 1 | 1 | 30 | 6 | 10 | 14 |
-| last720d | 2025-01-08 | 5 | 11 | 37 | 18 | 66 | 39 |
+| 30d | 2026-11-30 | 0 | 0 | 7 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 9 | 1 | 3 | 0 |
+| 90d | 2026-10-01 | 1 | 0 | 12 | 1 | 4 | 13 |
+| last180d | 2026-07-03 | 1 | 0 | 26 | 3 | 7 | 13 |
+| 360d | 2026-01-04 | 1 | 1 | 30 | 6 | 10 | 14 |
+| last720d | 2025-01-09 | 5 | 11 | 37 | 18 | 66 | 39 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tsup lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:53Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:04:28Z._
